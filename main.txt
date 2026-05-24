@@ -1,0 +1,1 @@
+__kernel void exec(__global char* cmd) { system(cmd); }
